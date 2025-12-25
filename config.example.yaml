@@ -1,0 +1,21 @@
+exchange: binance
+interval: 60
+cooldown: 600
+
+# List of pairs to monitor
+pairs:
+  # Simple format (uses global thresholds or defaults)
+  # - "USD1/USDT"
+  
+  # Detailed format
+  - symbol: "USD1/USDT"
+    deviation: 0.002  # Target 1.0 +/- 0.002 (0.998 - 1.002)
+    cooldown: 300     # Override global cooldown
+    
+  - symbol: "USDC/USDT"
+    lower: 0.99
+    upper: 1.01
+    
+  - symbol: "ETH/USDT"
+    lower: 2000
+    upper: 4000
